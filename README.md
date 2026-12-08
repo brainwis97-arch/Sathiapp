@@ -9,3 +9,9 @@ Notes: Reply uses WhatsApp's own notification reply button, so it works only for
 Upload this project to a GitHub repo. Open the Actions tab, pick "Build APK", wait, then download Sathi-debug-apk.
 If .github/workflows/build.yml did not upload, create it in GitHub with "Add file > Create new file" and paste its contents.
 Normal calls: "Rafi ke call koro" (needs Call permission). Emergency numbers are never dialed by Sathi.
+
+## v2: Siri-style launch
+Settings > Apps > Default apps > Digital assistant app > choose Sathi (the in-app button opens this screen).
+Then hold the power button (or use the assist gesture) and Sathi opens listening, even from the lock screen.
+Alarms run while locked. Calls, messages and replies ask you to unlock first.
+Uninstall the old Sathi before installing a new GitHub build (each build has a different debug signature).
